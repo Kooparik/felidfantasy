@@ -1,17 +1,43 @@
 body {
-	background-color: red;
+	background-color: white;
 }
 .container-global {
 	max-width: 960px;
 	margin: auto;
-	background-color: lightgrey;
+	background-color: rgba(0, 0, 0, 0);
+}
+.container-head-nav {
+	position: relative;
+	background-color: white;
+	height: 350px;
+}
+nav {
+	position: absolute;
+	bottom: 0;
+}
+.container-nav {
+	display: flex;
+	margin: auto;
+	width: 960px;
+}
+.container-nav > a {
+	margin: auto;
+}
+.container-content {
+	position: relative;
+	top: -25px;
+	z-index: 1;
 }
 .dialogue-box {
-	border-image: url(<IMAGE>) 27 27 23 23 fill / 27px 27px 23px 23px;
-	padding: 27px 27px 23px 23px;
+	border-image: url(https://kooparik.github.io/felidfantasy/assets/backgrounds/felid_textbox.png) 27 27 23 23 fill / 27px 27px 23px 23px;
+	padding: 27px 32px 23px 32px;
+	color: white;
+	text-shadow: 1px 2px black;
 }
 
 .dialogue-cropped {
-	border-image: url(<IMAGE>) 27 27 23 23 fill / 27px 27px 23px 23px;
-	padding: 27px 27px 23px 23px;
+	border-image: url(https://kooparik.github.io/felidfantasy/assets/backgrounds/felid_textbox_cropped.png) 27 27 23 23 fill / 27px 27px 23px 23px;
+	padding: 27px 27px 32px 23px;
+	color: white;
+	text-shadow: 1px 2px black;
 }
